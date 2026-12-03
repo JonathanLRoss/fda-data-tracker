@@ -1,10 +1,10 @@
 # Daily weather changes
-Date: 2026-12-02
+Date: 2026-12-03
 Maximum temperature changes (°F):
-- chicago: 41.9 → 50.6 (+8.7)
-- fayetteville: 60.8 → 67.3 (+6.5)
-- little-rock: 64.7 → 69.5 (+4.8)
-- atlanta: 60.7 → 63.3 (+2.6)
-- denver: 56.9 → 55.2 (-1.7)
+- little-rock: 69.5 → 59.7 (-9.8)
+- denver: 55.2 → 48.3 (-6.9)
+- houston: 72.0 → 78.4 (+6.4)
+- chicago: 50.6 → 55.2 (+4.6)
+- new-york: 47.8 → 52.1 (+4.3)
 New: None
 Gone: None
