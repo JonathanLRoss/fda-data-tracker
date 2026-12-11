@@ -139,3 +139,13 @@ date,item_id,item,source,temperature_2m_max,temperature_2m_min,precipitation_sum
 2026-12-10,los-angeles,Los Angeles,los-angeles,83.1,53.8,0.0,7.5
 2026-12-10,miami,Miami,miami,83.1,73.4,0.0,11.2
 2026-12-10,new-york,New York,new-york,52.2,34.2,0.0,6.4
+2026-12-11,atlanta,Atlanta,atlanta,54.1,37.2,0.0,19.2
+2026-12-11,chicago,Chicago,chicago,42.2,29.4,0.0,11.2
+2026-12-11,dallas,Dallas,dallas,68.1,38.0,0.0,13.8
+2026-12-11,denver,Denver,denver,60.9,31.9,0.0,9.7
+2026-12-11,fayetteville,Fayetteville,fayetteville,61.4,34.3,0.0,16.7
+2026-12-11,houston,Houston,houston,63.2,40.6,0.0,9.1
+2026-12-11,little-rock,Little Rock,little-rock,62.8,34.9,0.0,12.8
+2026-12-11,los-angeles,Los Angeles,los-angeles,74.9,51.7,0.0,8.1
+2026-12-11,miami,Miami,miami,75.8,55.7,0.0,13.7
+2026-12-11,new-york,New York,new-york,48.1,38.2,0.0,9.9
