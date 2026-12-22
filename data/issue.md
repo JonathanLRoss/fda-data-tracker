@@ -1,10 +1,10 @@
 # Daily weather changes
-Date: 2026-12-21
+Date: 2026-12-22
 Maximum temperature changes (°F):
-- new-york: 42.7 → 54.3 (+11.6)
-- miami: 69.7 → 77.3 (+7.6)
-- los-angeles: 74.7 → 69.6 (-5.1)
-- atlanta: 55.5 → 60.2 (+4.7)
-- chicago: 48.0 → 43.3 (-4.7)
+- chicago: 43.3 → 54.6 (+11.3)
+- denver: 64.8 → 53.7 (-11.1)
+- fayetteville: 57.1 → 65.6 (+8.5)
+- los-angeles: 69.6 → 61.9 (-7.7)
+- new-york: 54.3 → 47.2 (-7.1)
 New: None
 Gone: None
