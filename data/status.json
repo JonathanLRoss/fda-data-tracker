@@ -1,71 +1,60 @@
 {
-  "run_time": "2026-12-24T19:32:38.969042+00:00",
+  "run_time": "2026-12-25T19:20:31.062732+00:00",
   "first_run_date": "2026-11-25",
-  "days_with_success": 27,
-  "items": 0,
+  "days_with_success": 28,
+  "items": 10,
   "new_today": [],
-  "gone_today": [
-    "atlanta",
-    "chicago",
-    "dallas",
-    "denver",
-    "fayetteville",
-    "houston",
-    "little-rock",
-    "los-angeles",
-    "miami",
-    "new-york"
-  ],
+  "gone_today": [],
   "sources": [
     {
       "name": "little-rock",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 1
     },
     {
       "name": "fayetteville",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 1
     },
     {
       "name": "dallas",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 1
     },
     {
       "name": "houston",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 1
     },
     {
       "name": "new-york",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 1
     },
     {
       "name": "chicago",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 1
     },
     {
       "name": "los-angeles",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 1
     },
     {
       "name": "miami",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 1
     },
     {
       "name": "denver",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 1
     },
     {
       "name": "atlanta",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 1
     }
   ]
 }
