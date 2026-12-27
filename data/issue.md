@@ -1,10 +1,10 @@
 # Daily weather changes
-Date: 2026-12-26
+Date: 2026-12-27
 Maximum temperature changes (°F):
-- new-york: 61.9 → 42.8 (-19.1)
-- dallas: 59.6 → 70.3 (+10.7)
-- houston: 57.9 → 67.5 (+9.6)
-- atlanta: 41.5 → 50.6 (+9.1)
-- chicago: 31.5 → 40.6 (+9.1)
+- denver: 46.8 → 55.3 (+8.5)
+- dallas: 70.3 → 62.8 (-7.5)
+- fayetteville: 57.9 → 50.6 (-7.3)
+- atlanta: 50.6 → 46.2 (-4.4)
+- miami: 73.6 → 77.6 (+4.0)
 New: None
 Gone: None
