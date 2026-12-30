@@ -1,10 +1,10 @@
 # Daily weather changes
-Date: 2026-12-29
+Date: 2026-12-30
 Maximum temperature changes (°F):
-- miami: 69.5 → 61.5 (-8.0)
-- los-angeles: 73.2 → 68.2 (-5.0)
-- fayetteville: 51.3 → 47.6 (-3.7)
-- denver: 50.4 → 47.1 (-3.3)
-- dallas: 62.2 → 59.2 (-3.0)
+- denver: 47.1 → 58.1 (+11.0)
+- los-angeles: 68.2 → 58.7 (-9.5)
+- atlanta: 44.7 → 50.4 (+5.7)
+- dallas: 59.2 → 64.0 (+4.8)
+- houston: 57.3 → 62.0 (+4.7)
 New: None
 Gone: None
